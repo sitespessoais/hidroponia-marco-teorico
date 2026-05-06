@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidroponía · Marco Teórico</title>
+    <meta name="description" content="Marco teórico sobre hidroponía: sistemas NFT, raíz flotante, soluciones nutritivas, sustratos y proyecciones futuras.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- Hojas decorativas flotantes -->
+    <div class="floating-leaves" aria-hidden="true">
+        <svg class="leaf leaf-1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4C18 4 8 18 8 32c0 14 10 28 24 28s24-14 24-28C56 18 46 4 32 4zm0 48c-1 0-2-1-2-2V20c0-1 1-2 2-2s2 1 2 2v30c0 1-1 2-2 2z" fill="currentColor"/>
+        </svg>
+        <svg class="leaf leaf-2" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4C18 4 8 18 8 32c0 14 10 28 24 28s24-14 24-28C56 18 46 4 32 4z" fill="currentColor"/>
+        </svg>
+        <svg class="leaf leaf-3" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4C18 4 8 18 8 32c0 14 10 28 24 28s24-14 24-28C56 18 46 4 32 4zm0 48c-1 0-2-1-2-2V20c0-1 1-2 2-2s2 1 2 2v30c0 1-1 2-2 2z" fill="currentColor"/>
+        </svg>
+        <svg class="leaf leaf-4" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4C18 4 8 18 8 32c0 14 10 28 24 28s24-14 24-28C56 18 46 4 32 4z" fill="currentColor"/>
+        </svg>
+    </div>
+
+    <!-- Header / Nav -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#top" class="site-title">
+                <span class="site-icon">
+                    <!-- Ícone escuro (manter como está) -->
+                    <svg class="icon-ink" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                        <path d="M16 2C9 2 4 8 4 15c0 5 3 9 7 11v2c0 1 1 2 2 2h6c1 0 2-1 2-2v-2c4-2 7-6 7-11 0-7-5-13-12-13z" fill="currentColor"/>
+                        <path d="M16 8v16M11 13l5 3 5-3M11 18l5 3 5-3" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    </svg>
+
+                    <!-- Ícone claro (folha branca com detalhes vazados/transparente) -->
+                    <svg class="icon-light" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                        <defs>
+                            <mask id="leaf-cutout-mask">
+                                <rect width="32" height="32" fill="white"/>
+                                <!-- Tudo que for preto aqui vira “vazado” -->
+                                <path d="M16 8v16M11 13l5 3 5-3M11 18l5 3 5-3" stroke="black" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </mask>
+                        </defs>
+                        <path d="M16 2C9 2 4 8 4 15c0 5 3 9 7 11v2c0 1 1 2 2 2h6c1 0 2-1 2-2v-2c4-2 7-6 7-11 0-7-5-13-12-13z" fill="white" mask="url(#leaf-cutout-mask)"/>
+                    </svg>
+                </span>
+                <span class="site-text">
+                    <span class="site-eyebrow">Marco Teórico</span>
+                    <span class="site-name">Hidroponía</span>
+                </span>
+            </a>
+            <nav class="nav-links">
+                <a href="#sobre">Introducción</a>
+                <a href="#marco-teorico">Marco Teórico</a>
+                <a href="#documentos">Documentos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="nav-toggle-lines" aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <div class="mobile-menu-backdrop" data-close="true" aria-hidden="true"></div>
+        <div class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Menú">
+            <div class="mobile-menu-header">
+                <span class="mobile-menu-title">Menú</span>
+                <button class="mobile-menu-close" type="button" aria-label="Cerrar menú" data-close="true">×</button>
+            </div>
+            <nav class="mobile-menu-links">
+                <a href="#sobre" data-close="true">Introducción</a>
+                <a href="#marco-teorico" data-close="true">Marco Teórico</a>
+                <a href="#documentos" data-close="true">Documentos</a>
+                <a href="#contacto" data-close="true">Contacto</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-gradient"></div>
+            <div class="water-waves">
+                <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                    <path fill="rgba(255,255,255,0.15)" d="M0,160L60,170C120,180,240,200,360,192C480,184,600,148,720,138C840,128,960,144,1080,160C1200,176,1320,192,1380,200L1440,208L1440,320L0,320Z"></path>
+                </svg>
+                <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                    <path fill="rgba(255,255,255,0.25)" d="M0,224L60,213C120,202,240,180,360,186C480,192,600,224,720,224C840,224,960,192,1080,176C1200,160,1320,160,1380,160L1440,160L1440,320L0,320Z"></path>
+                </svg>
+            </div>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-tag">
+                <span class="tag-dot"></span>
+                Marco Teórico · Cultivo sin suelo
+            </span>
+            <h1 class="hero-title">
+                Cultivar con <span class="title-accent">agua</span>,<br>
+                cosechar con <span class="title-accent-wrap"><span class="title-accent">conciencia</span>.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Una recopilación completa sobre la hidroponía: sistemas, soluciones nutritivas,
+                sustratos y el futuro de una agricultura más limpia, eficiente y sostenible.
+            </p>
+            <div class="hero-actions">
+                <a href="#documentos" class="btn btn-primary">
+                    Ver documentos
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#marco-teorico" class="btn btn-ghost">Saber más</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-num">6</div>
+                    <div class="stat-label">Documentos</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-label">Sin suelo</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">+90%</div>
+                    <div class="stat-label">Ahorro de agua</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre / Introducción -->
+    <section id="sobre" class="section section-about">
+        <div class="container two-cols">
+            <div class="col">
+                <span class="section-label">¿Qué es la hidroponía?</span>
+                <h2 class="section-title">La naturaleza se encuentra con la <span class="accent-underline">tecnología</span>.</h2>
+                <p class="section-text">
+                    La <strong>hidroponía</strong> es una técnica de cultivo en la cual las plantas crecen en
+                    soluciones nutritivas disueltas en agua, sin necesidad de suelo. Es una respuesta
+                    moderna a la demanda de alimentos más saludables, a la escasez de áreas cultivables y
+                    a la creciente preocupación por el uso consciente del agua.
+                </p>
+                <p class="section-text">
+                    Este marco teórico reúne seis documentos fundamentales que abordan, desde la
+                    introducción conceptual hasta las proyecciones futuras, pasando por los principales
+                    sistemas (NFT y raíz flotante), las soluciones nutritivas y los sustratos utilizados.
+                </p>
+                <ul class="feature-list">
+                    <li>
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2v6m0 0a4 4 0 014 4v8a2 2 0 01-2 2h-4a2 2 0 01-2-2v-8a4 4 0 014-4z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+                        </span>
+                        <span>Mayor control sobre los nutrientes y el ambiente</span>
+                    </li>
+                    <li>
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2C8 8 5 11 5 15a7 7 0 1014 0c0-4-3-7-7-13z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Ahorro significativo de agua en comparación con el cultivo tradicional</span>
+                    </li>
+                    <li>
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 12h4l3-9 4 18 3-9h4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Crecimiento más rápido y productividad elevada</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="col col-visual">
+                <div class="visual-card">
+                    <div class="visual-glow"></div>
+                    <svg class="plant-illustration" viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Recipiente de vidrio -->
+                        <rect x="60" y="200" width="180" height="140" rx="14" fill="rgba(255,255,255,0.4)" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+                        <!-- Agua -->
+                        <rect x="64" y="240" width="172" height="96" rx="10" fill="rgba(160,220,200,0.5)"/>
+                        <!-- Superficie del agua -->
+                        <ellipse cx="150" cy="240" rx="86" ry="6" fill="rgba(255,255,255,0.4)"/>
+                        <!-- Raíces -->
+                        <path d="M150 230 Q140 260 130 290 M150 230 Q160 260 170 295 M150 230 Q145 270 135 320 M150 230 Q155 280 165 325 M150 230 L150 320" stroke="#e8d3a8" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        <!-- Tallo -->
+                        <path d="M150 230 L150 100" stroke="#3d8c5a" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Hojas -->
+                        <path d="M150 180 Q110 170 90 140 Q120 145 150 180 Z" fill="#4caf6f"/>
+                        <path d="M150 180 Q190 170 210 140 Q180 145 150 180 Z" fill="#5cc081"/>
+                        <path d="M150 150 Q105 130 85 90 Q125 100 150 150 Z" fill="#3d8c5a"/>
+                        <path d="M150 150 Q195 130 215 90 Q175 100 150 150 Z" fill="#4caf6f"/>
+                        <path d="M150 120 Q120 90 110 50 Q140 70 150 120 Z" fill="#5cc081"/>
+                        <path d="M150 120 Q180 90 190 50 Q160 70 150 120 Z" fill="#4caf6f"/>
+                        <!-- Hoja superior -->
+                        <path d="M150 100 Q140 80 150 60 Q160 80 150 100 Z" fill="#6dd396"/>
+                        <!-- Gotas de agua -->
+                        <circle cx="100" cy="290" r="3" fill="rgba(255,255,255,0.7)"/>
+                        <circle cx="200" cy="310" r="2" fill="rgba(255,255,255,0.7)"/>
+                        <circle cx="160" cy="280" r="2.5" fill="rgba(255,255,255,0.7)"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marco Teórico -->
+    <section id="marco-teorico" class="section section-theory">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Estructura del Estudio</span>
+                <h2 class="section-title">Marco <span class="accent-underline">Teórico</span></h2>
+                <p class="section-text">
+                    Los documentos a continuación forman la base teórica de nuestro proyecto. Se han
+                    organizado en una secuencia lógica que parte de la introducción conceptual hasta la
+                    aplicación práctica y las proyecciones para el futuro.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">01</div>
+                    <div class="timeline-content">
+                        <h3>Fundamentación</h3>
+                        <p>Conceptos iniciales e introducción a la hidroponía como técnica de cultivo sin suelo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">02</div>
+                    <div class="timeline-content">
+                        <h3>Sistemas de cultivo</h3>
+                        <p>Estudio de los principales sistemas hidropónicos: NFT y raíz flotante.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">03</div>
+                    <div class="timeline-content">
+                        <h3>Insumos y nutrición</h3>
+                        <p>Soluciones nutritivas, fertilizantes y sustratos para el desarrollo de las plantas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">04</div>
+                    <div class="timeline-content">
+                        <h3>Visión a futuro</h3>
+                        <p>Proyecciones e impactos de la hidroponía en la agricultura y la sostenibilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentos -->
+    <section id="documentos" class="section section-docs">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">Bibliografía</span>
+                <h2 class="section-title">Documentos del <span class="accent-underline">marco teórico</span></h2>
+                <p class="section-text">
+                    Haz clic en cada documento para abrir el PDF completo en una nueva pestaña.
+                </p>
+            </div>
+
+            <div class="docs-grid">
+                <!-- Card 1 -->
+                <a class="doc-card" href="Introducci%C3%B3n%20a%20la%20parte%202.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M12 2v6m0 0c-3 0-5 2-5 5v6a3 3 0 003 3h4a3 3 0 003-3v-6c0-3-2-5-5-5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Introducción</span>
+                    <h3 class="doc-title">Introducción a la parte 2</h3>
+                    <p class="doc-desc">Presentación inicial y contextualización sobre la hidroponía, conceptos básicos y fundamentos de la técnica.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+
+                <!-- Card 2 -->
+                <a class="doc-card" href="Construcci%C3%B3n%20de%20un%20sistema%20hidrop%C3%B3nico%20NTF.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                            <circle cx="7" cy="6" r="1.5" fill="currentColor"/>
+                            <circle cx="14" cy="12" r="1.5" fill="currentColor"/>
+                            <circle cx="10" cy="18" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Sistema</span>
+                    <h3 class="doc-title">Sistema Hidropónico NFT</h3>
+                    <p class="doc-desc">Construcción de un sistema NFT (Nutrient Film Technique), con flujo continuo de solución nutritiva.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+
+                <!-- Card 3 -->
+                <a class="doc-card" href="Gu%C3%ADa%20para%20el%20desarrollo%20de%20un%20sistema%20de%20ra%C3%ADz%20flotante.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M3 16h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 4v8M8 8l4-4 4 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M5 20c2-1 5-1 7 0s5 1 7 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Sistema</span>
+                    <h3 class="doc-title">Raíz Flotante</h3>
+                    <p class="doc-desc">Guía para el desarrollo de un sistema de raíz flotante, ideal para el cultivo de hortalizas de hoja.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+
+                <!-- Card 4 -->
+                <a class="doc-card" href="Fertilizantes%20para%20preparar%20las%20soluciones%20nutritivas%20en%20hidropon%C3%ADa.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M9 2h6v4H9z" fill="currentColor"/>
+                            <path d="M7 6h10l-1 14a2 2 0 01-2 2h-4a2 2 0 01-2-2L7 6z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M10 12h4M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Nutrición</span>
+                    <h3 class="doc-title">Fertilizantes y Soluciones Nutritivas</h3>
+                    <p class="doc-desc">Fertilizantes utilizados para preparar las soluciones nutritivas esenciales para el crecimiento de las plantas en hidroponía.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+
+                <!-- Card 5 -->
+                <a class="doc-card" href="SUSTRATO%20PARA%20LAS%20PLANTAS.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M4 14c2-2 4-2 6 0s4 2 6 0 4-2 4 0v6H4v-6z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/>
+                            <circle cx="8" cy="10" r="1.5" fill="currentColor"/>
+                            <circle cx="14" cy="8" r="1.5" fill="currentColor"/>
+                            <circle cx="17" cy="11" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Sustrato</span>
+                    <h3 class="doc-title">Sustrato para las Plantas</h3>
+                    <p class="doc-desc">Tipos de sustratos utilizados en hidroponía, sus características y función como soporte para las plantas.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+
+                <!-- Card 6 -->
+                <a class="doc-card" href="Proyecci%C3%B3n%20futura%20de%20la%20hidropon%C3%ADa.pdf" target="_blank" rel="noopener">
+                    <div class="doc-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28">
+                            <path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14 7h7v7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="doc-tag">Futuro</span>
+                    <h3 class="doc-title">Proyección Futura de la Hidroponía</h3>
+                    <p class="doc-desc">Análisis de las tendencias, posibilidades y el futuro de la hidroponía en el contexto de la agricultura sostenible.</p>
+                    <span class="doc-link">
+                        Abrir PDF
+                        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-decor" aria-hidden="true">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="100" r="60" stroke="rgba(255,255,255,0.2)" stroke-width="2" fill="none"/>
+                        <circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,0.1)" stroke-width="2" fill="none"/>
+                        <circle cx="100" cy="100" r="40" fill="rgba(255,255,255,0.1)"/>
+                    </svg>
+                </div>
+                <div class="cta-content">
+                    <h2>¿Listo para sumergirte en la hidroponía?</h2>
+                    <p>Explora los documentos completos y construye un conocimiento sólido sobre esta técnica revolucionaria.</p>
+                    <a href="#documentos" class="btn btn-light">
+                        Ver todos los documentos
+                        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#top" class="site-title">
+                    <span class="site-icon">
+                        <svg class="icon-light" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                            <defs>
+                                <mask id="leaf-cutout-mask-footer">
+                                    <rect width="32" height="32" fill="white"/>
+                                    <path d="M16 8v16M11 13l5 3 5-3M11 18l5 3 5-3" stroke="black" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                </mask>
+                            </defs>
+                            <path d="M16 2C9 2 4 8 4 15c0 5 3 9 7 11v2c0 1 1 2 2 2h6c1 0 2-1 2-2v-2c4-2 7-6 7-11 0-7-5-13-12-13z" fill="white" mask="url(#leaf-cutout-mask-footer)"/>
+                        </svg>
+                    </span>
+                    <span class="site-text">
+                        <span class="site-eyebrow">Marco Teórico</span>
+                        <span class="site-name">Hidroponía</span>
+                    </span>
+                </a>
+                <p>Marco teórico del proyecto escolar sobre la hidroponía.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <a href="#sobre">Introducción</a>
+                    <a href="#marco-teorico">Marco Teórico</a>
+                    <a href="#documentos">Documentos</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Documentos</h4>
+                    <a href="Introducci%C3%B3n%20a%20la%20parte%202.pdf" target="_blank" rel="noopener">Introducción</a>
+                    <a href="Construcci%C3%B3n%20de%20un%20sistema%20hidrop%C3%B3nico%20NTF.pdf" target="_blank" rel="noopener">Sistema NFT</a>
+                    <a href="Gu%C3%ADa%20para%20el%20desarrollo%20de%20un%20sistema%20de%20ra%C3%ADz%20flotante.pdf" target="_blank" rel="noopener">Raíz Flotante</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Más</h4>
+                    <a href="Fertilizantes%20para%20preparar%20las%20soluciones%20nutritivas%20en%20hidropon%C3%ADa.pdf" target="_blank" rel="noopener">Fertilizantes</a>
+                    <a href="SUSTRATO%20PARA%20LAS%20PLANTAS.pdf" target="_blank" rel="noopener">Sustratos</a>
+                    <a href="Proyecci%C3%B3n%20futura%20de%20la%20hidropon%C3%ADa.pdf" target="_blank" rel="noopener">Proyección Futura</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© <span id="year"></span> Proyecto Escolar · Marco Teórico de Hidroponía.</p>
+                <p class="footer-tag">Cultivar es cuidar</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
